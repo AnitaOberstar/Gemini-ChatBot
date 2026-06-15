@@ -26,25 +26,25 @@ The app allows users to ask questions to a chatbot and displays:
 
 ### 1. Clone the repository
 
-```git clone <your-repo-url>``
+```git clone <your-repo-url>```
 
 ## Backend Setup
-cd backend
-npm install
+- cd backend
+- npm install
 -create `.env` (GEMINI_API_KEY=your_api_key_here and DB credentials...)
 
 ### Configure MySQL in `config.js` and create the database
 Import `db/data.sql`
 
 ### Start backend 
-npm start
-You should get the console message: `Backend runs at: ws://localhost:4000`
+- npm start
+- You should get the console message: `Backend runs at: ws://localhost:4000`
 
 ## Frontend Setup
-cd frontend
-npm install
-npm run dev
-`Frontend runs at: http://localhost:5173`
+- cd frontend
+- npm install
+- npm run dev
+- `Frontend runs at: http://localhost:5173`
 
 ## WebSocket Protokol
 
