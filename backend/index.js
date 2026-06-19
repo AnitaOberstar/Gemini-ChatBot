@@ -9,7 +9,9 @@ const pool = require('./config');
 const { askGemini } = require('./geminiHelper');
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: "https://gemini-chatbot-lvsv.onrender.com/"
+}));
 app.use(express.json());
 
 // quick sanity check route
