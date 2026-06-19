@@ -16,7 +16,7 @@ export default function App() {
 
   useEffect(() => {
     // connect once
-    const sock = new WebSocket("ws://localhost:4000");
+    const sock = new WebSocket("ws:gemini-chatbot-lvsv.onrender.com/");
 
     sock.onopen = () => {
       console.log("ws open");
